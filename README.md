@@ -83,7 +83,7 @@ const shreya = {
 ### ☁️ Tools & Platforms
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,figma,framer,netlify,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,netlify,vercel" />
 </p>
 
 ---
