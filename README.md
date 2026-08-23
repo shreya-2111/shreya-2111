@@ -1,21 +1,184 @@
-# 💫 About Me:
-- 🎓 BCA Graduate  <br>- 📚 Currently pursuing MSCIT  <br>- 💻 Full Stack Developer & MERN Stack Learner  <br>- 🐍 Exploring Python Development  <br>- 📱 Learning Flutter for mobile app development  <br>- 🌐 Passionate about creating modern websites & web applications  <br>- 🚀 Love building real-world projects  <br>- 📍 Ahmedabad, Gujarat, India  <br>- 📧 Email: shreyaraval482@gmail.com<br>- ✨ Always learning new technologies and improving my skills
+# 👩‍💻 SHREYA RAVAL
 
+### `Full-Stack Developer • MERN Stack • Python • Flutter`
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shreya_raval_2111) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shreya raval) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreyaraval482@gmail.com) 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;MERN+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Python+%7C+Django+%7C+MySQL;Building+Real-World+Projects" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Joomla](https://img.shields.io/badge/joomla-%235091CD.svg?style=for-the-badge&logo=joomla&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shreya-2111&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=shreya-2111&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shreya-2111&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shreya-2111&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2CFF&height=120&section=header&text=Welcome%20to%20my%20Profile&fontSize=28&fontColor=ffffff&animation=twinkling" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=shreya-2111&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ⚡ `who_am_i()`
+
+```javascript
+const shreya = {
+    name: "Shreya Raval",
+    role: "Full-Stack Developer",
+    education: "MSc IT — Full Stack Development",
+    location: "Ahmedabad, Gujarat, India",
+
+    currentlyLearning: [
+        "Advanced React",
+        "Node.js",
+        "Python",
+        "Django",
+        "Flutter"
+    ],
+
+    interests: [
+        "Web Development",
+        "Mobile App Development",
+        "UI/UX",
+        "Real-World Projects"
+    ],
+
+    goal: "Build scalable and meaningful digital products 🚀"
+};
+```
+
+---
+
+## 🧠 ABOUT ME
+
+* 🎓 BCA Graduate
+* 📚 Currently pursuing **MSc IT — Full Stack Development**
+* 💻 Full-Stack Developer & MERN Stack Learner
+* 🐍 Exploring Python & Django
+* 📱 Learning Flutter for mobile development
+* 🚀 Passionate about building real-world applications
+* 🎨 Interested in modern UI/UX and interactive experiences
+* ⚡ Always learning new technologies
+
+---
+
+## 🛠️ TECH ARSENAL
+
+### 💻 Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,dart,html,css,java,js,python" />
+</p>
+
+### ⚛️ Frontend
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,vite,angular,bootstrap,tailwind,flutter" />
+</p>
+
+### ⚙️ Backend
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,nestjs" />
+</p>
+
+### 🗄️ Database
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+</p>
+
+### ☁️ Tools & Platforms
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,figma,framer,netlify,vercel,aws" />
+</p>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+### 🌍 GlobeTrotter
+
+> Smart travel planning and itinerary management platform.
+
+**Tech:** React • Node.js • MongoDB
+
+### 🏠 SpaceNova AI
+
+> AI-powered interior design SaaS platform for creating modern spaces.
+
+**Tech:** React • Node.js • MongoDB • AI
+
+### 🎓 Vidhyarth
+
+> Smart academic and communication assistant for faculty and students.
+
+**Tech:** React • Django • MySQL
+
+### 🏢 AssetFlow
+
+> Enterprise asset and resource management system with intelligent workflows.
+
+**Tech:** React • FastAPI • MySQL
+
+---
+
+## 📊 GITHUB ANALYTICS
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=shreya-2111&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=7B2CFF" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=shreya-2111&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=7B2CFF" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreya-2111&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF" />
+</p>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<p align="center">
+
+<a href="https://github.com/shreya-2111">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shreya-raval">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:shreyaraval482@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+## 💡 CURRENT MISSION
+
+```text
+┌──────────────────────────────────────────────┐
+│                                              │
+│   LEARN  →  BUILD  →  CREATE  →  IMPROVE   │
+│                                              │
+│   Turning ideas into real-world products.   │
+│                                              │
+└──────────────────────────────────────────────┘
+```
+
+---
+
+<p align="center">
+
+### ⚡ `Code. Create. Learn. Repeat.`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CFF,100:00F7FF&height=100&section=footer" />
+
+</p>
