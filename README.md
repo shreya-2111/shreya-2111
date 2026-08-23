@@ -165,9 +165,9 @@ const shreya = {
 ```text
 ┌──────────────────────────────────────────────┐
 │                                              │
-│   LEARN  →  BUILD  →  CREATE  →  IMPROVE   │
+│   LEARN  →  BUILD  →  CREATE  →  IMPROVE     │
 │                                              │
-│   Turning ideas into real-world products.   │
+│   Turning ideas into real-world products.    │
 │                                              │
 └──────────────────────────────────────────────┘
 ```
