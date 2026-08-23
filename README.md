@@ -1,6 +1,6 @@
 # 👩‍💻 SHREYA RAVAL
 
-### `Full-Stack Developer • MERN Stack • Python • Flutter`
+### `Full-Stack Developer • MERN Stack • Flutter`
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;MERN+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Python+%7C+Django+%7C+MySQL;Building+Real-World+Projects" />
@@ -22,10 +22,10 @@ const shreya = {
     location: "Ahmedabad, Gujarat, India",
 
     currentlyLearning: [
-        "Advanced React",
+        "Advanced ReactJS",
         "Node.js",
-        "Python",
-        "Django",
+        "MongoDB",
+        "ExpressJS",
         "Flutter"
     ],
 
@@ -47,7 +47,6 @@ const shreya = {
 * 🎓 BCA Graduate
 * 📚 Currently pursuing **MSc IT — Full Stack Development**
 * 💻 Full-Stack Developer & MERN Stack Learner
-* 🐍 Exploring Python & Django
 * 📱 Learning Flutter for mobile development
 * 🚀 Passionate about building real-world applications
 * 🎨 Interested in modern UI/UX and interactive experiences
@@ -60,7 +59,7 @@ const shreya = {
 ### 💻 Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=c,cpp,dart,html,css,java,js,python" />
+<img src="https://skillicons.dev/icons?i=c,cpp,dart,html,css,java,js" />
 </p>
 
 ### ⚛️ Frontend
@@ -72,7 +71,7 @@ const shreya = {
 ### ⚙️ Backend
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,nestjs" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
 </p>
 
 ### 🗄️ Database
@@ -84,7 +83,7 @@ const shreya = {
 ### ☁️ Tools & Platforms
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,figma,framer,netlify,vercel,aws" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,framer,netlify,vercel" />
 </p>
 
 ---
@@ -149,7 +148,7 @@ const shreya = {
 <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/shreya-raval">
+<a href="https://www.linkedin.com/in/shreya-raval-a5a4b1326">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
